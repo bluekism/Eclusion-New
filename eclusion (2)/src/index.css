@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Prata&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", "Prata", "Playfair Display", Georgia, serif;
+  --font-sans: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-sky-blue: #A1D4E2;
+  --color-yellow-pastel: #FCE251;
+  --color-green-accent: #5F9514;
+}
+
+/* Modern refined elements */
+body {
+  font-family: var(--font-sans);
+  background-color: #f0f9ff; /* Extra fresh soft summer blue-white canvas background */
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+/* Rounded sleek shadow styling */
+.premium-shadow {
+  box-shadow: 0 10px 30px -5px rgba(161, 212, 226, 0.3);
+}
+
+.premium-card {
+  background: #ffffff;
+  border: 1px solid rgba(161, 212, 226, 0.4);
+  border-radius: 2rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -5px rgba(161, 212, 226, 0.5);
+}
+
+/* Custom animations and summer waves */
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.summer-wave {
+  animation: wave 6s ease-in-out infinite;
+}
+
+/* Styled scrollbar for our elegant layout */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f9ff;
+}
+::-webkit-scrollbar-thumb {
+  background: #A1D4E2;
+  border-radius: 999px;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Eclusion",
+  "description": "Empowering Creavity through Inclusion - A summer-vibes platform featuring handmade products designed by talented children with disabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
